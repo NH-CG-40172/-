@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>うみのひみつ探検隊｜海上自衛隊キッズサイト（学内コンテスト カンプ）</title>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div id="loader">
+    <div class="sonar"></div>
+    <p>出港じゅんび中…</p>
+  </div>
+  <div id="wipe"><img src="img/02_ship_silhouette.png" alt=""></div>
+
+  <header>
+    <a class="logo" href="#top"><img src="img/03_logo.jpg" alt="ロゴ"><span><small><ruby>海上自衛隊<rt>かいじょうじえいたい</rt>
+            </ruby></small><b>うみのひみつ<ruby>探検隊<rt>たんけんたい</rt></ruby></b></span></a>
+    <nav>
+      <a href="#mission">しごとを<ruby>知<rt>し</rt></ruby>る</a>
+      <a href="#ships"><ruby>船<rt>ふね</rt></ruby>・<ruby>航空機<rt>こうくうき</rt></ruby></a>
+      <a href="#people"><ruby>人<rt>ひと</rt></ruby>を知る</a>
+      <a href="#theater"><ruby>動画<rt>どうが</rt></ruby></a>
+      <a href="#quiz">クイズ</a>
+      <a class="join" href="#event">海上自衛隊になりたい！</a>
+    </nav>
+    <button id="hmb" type="button" aria-label="メニューをひらく"
+      aria-expanded="false"><span></span><span></span><span></span></button>
+    <div id="progress"></div>
+  </header>
+
+  <main>
+    <section id="top">
+      <div class="hero-bg" id="heroBg"><i></i></div>
+      <video id="heroVideo" src="hero.mp4" muted loop autoplay playsinline hidden></video>
+      <div class="wrap hero-text">
+        <p style="--d:.1s">さあ、知らなかった<ruby>海<rt>うみ</rt></ruby>の<ruby>世界<rt>せかい</rt></ruby>へ！</p>
+        <p style="--d:.2s"><span class="pill">海上自衛隊 キッズサイト</span></p>
+        <h1 id="title">海上自衛隊の「なぜ？」を、|見つけにいこう。</h1>
+        <p class="marker" style="--d:1.3s"><span>船のこと。海を<ruby>守<rt>まも</rt>
+              </ruby>るしごとのこと。</span><br><span>きみの「知りたい」が、ここにある。</span></p>
+        <p style="--d:1.6s"><a class="btn" href="#about">海上自衛隊ってなに？<i>↓</i></a> <a class="btn sub" href="#theater">▶
+            動画を見る</a></p>
+      </div>
+      <div class="waves w2" aria-hidden="true"></div>
+      <div class="waves" aria-hidden="true"></div>
+    </section>
+    <div class="band">
+      <div>
+        <span>きみの<ruby>毎日<rt>まいにち</rt></ruby>と、海はつながっている。</span><span>⚓ 出港！ うみのひみつをさがしにいこう ⚓</span><span>きみの<ruby>毎日<rt>
+              まいにち</rt></ruby>と、海はつながっている。</span><span>⚓ 出港！ うみのひみつをさがしにいこう ⚓</span>
+        <span>きみの<ruby>毎日<rt>まいにち</rt></ruby>と、海はつながっている。</span><span>⚓ 出港！ うみのひみつをさがしにいこう ⚓</span><span>きみの<ruby>毎日<rt>
+              まいにち</rt></ruby>と、海はつながっている。</span><span>⚓ 出港！ うみのひみつをさがしにいこう ⚓</span>
+      </div>
+    </div>
+
+    <section id="about" style="padding-top:50px">
+      <div class="bgword" data-move="-.35" style="top:42%;left:30%">JAPAN SEA</div>
+      <div class="wrap">
+        <div class="toc rv z">
+          <a href="#mission"><b>01</b>しごとを知る</a><a href="#ships"><b>02</b>船・航空機を見る</a>
+          <a href="#people"><b>03</b><ruby>隊員<rt>たいいん</rt></ruby>を知る</a><a href="#quiz"><b>04</b>クイズに<ruby>挑戦<rt>ちょうせん
+              </rt></ruby></a>
+        </div>
+        <div class="qa">
+          <div class="rv l"><b>Q.</b>
+            <div class="box">
+              <h2>海上自衛隊ってなに？</h2>
+            </div>
+          </div>
+          <div class="rv r"><b>A.</b>
+            <div class="box">
+              <p><ruby>日本<rt>にほん</rt></ruby>は、まわりを海に<ruby>囲<rt>かこ</rt></ruby>まれた<ruby>国<rt>くに</rt></ruby>。<br><ruby>食
+                  <rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>や生活に<ruby>必要<rt>ひつよう</rt></ruby>な物の<ruby>多<rt>おお</rt>
+                  </ruby>くも、海を<ruby>通<rt>とお</rt></ruby>って<ruby>届<rt>とど</rt></ruby>くんだ。<br>海上自衛隊は、そんな海の<ruby>安全<rt>あんぜん
+                  </rt></ruby>を守るしごとをしているよ。</p>
+            </div>
+          </div>
+        </div>
+        <div class="three">
+          <a class="rv" href="#mission">どんな役わりがあるの？<strong>知る</strong></a>
+          <a class="rv" style="transition-delay:.15s" href="#ships">どんな船や人がいるの？<strong>見つける</strong></a>
+          <a class="rv" style="transition-delay:.3s" href="#quiz">クイズでふりかえろう<strong>たしかめる</strong></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="mission">
+      <div class="bgword" data-move=".3" style="top:40px;right:-10%">OUR MISSION</div>
+      <div class="wrap">
+        <p class="no rv l">01　/　OUR MISSION</p>
+        <div class="center">
+          <h2 class="titlebox rv z">海上自衛隊の主な３つの活動</h2>
+          <p class="lead rv">海上自衛隊はたくさんいろんな活動をしているよ！<br>その中から３つ選んで紹介するね！</p>
+        </div>
+        <h3 style="margin-top:70px"><span class="hl rv">海を守る、３つのしごと。</span></h3>
+        <div class="cards3">
+          <article class="mcard rv l">
+            <h3><b>01</b><span>日本の海を守る</span></h3>
+            <div class="tilt"><img src="img/04_mission_protect.jpg" alt="海を進む護衛艦"><button data-pop="m1">詳しく！</button>
+            </div>
+          </article>
+          <article class="mcard rv">
+            <h3><b>02</b><span><ruby>災害<rt>さいがい</rt></ruby>のときの<ruby>支援<rt>しえん</rt></ruby></span></h3>
+            <div class="tilt"><img src="img/05_mission_disaster.jpg" alt="災害派遣で活動する隊員"><button
+                data-pop="m2">詳しく！</button></div>
+          </article>
+          <article class="mcard rv r">
+            <h3><b>03</b><span>世界の<ruby>国々<rt>くにぐに</rt></ruby>と<ruby>協力<rt>きょうりょく</rt></ruby></span></h3>
+            <div class="tilt"><img src="img/06_mission_world.jpg" alt="各国の隊員"><button data-pop="m3">詳しく！</button></div>
+          </article>
+        </div>
+        <div class="flow" id="flow">
+          <div class="line"></div>
+          <div class="step">
+            <div class="panel rv l">
+              <h4>01.日本の海を守る</h4>日本の<ruby>海域<rt>かいいき</rt></ruby>に入ってくる<ruby>国籍<rt>こくせき</rt></ruby><ruby>不明<rt>ふめい</rt>
+                </ruby>の<ruby>不審船<rt>ふしんせん</rt></ruby>を追い出したり、日本にミサイルがもし<ruby>飛<rt>と</rt></ruby>んできたときに<ruby>迎撃<rt>げいげき
+                </rt></ruby>する<ruby>役割<rt>やくわり</rt></ruby>もあるんだ！
+            </div><b class="big">01</b><b class="word" data-slide="1">日本防衛</b>
+          </div>
+          <div class="step r">
+            <div class="panel rv r">
+              <h4>02.災害のときの支援</h4>日本で災害が起こったときに「災害<ruby>派遣<rt>はけん</rt></ruby>」と<ruby>呼<rt>よ</rt></ruby>ばれる<ruby>被災者<rt>
+                  ひさいしゃ</rt></ruby>の<ruby>救助<rt>きゅうじょ</rt></ruby>や支援を行うために海から<ruby>物資<rt>ぶっし</rt></ruby>や隊員を乗せて救助に向かうよ！
+            </div><b class="big">02</b><b class="word" data-slide="-1">災害派遣</b>
+          </div>
+          <div class="step">
+            <div class="panel rv l">
+              <h4>03.世界の国々と協力</h4>海上自衛隊は日本の自衛隊<ruby>以外<rt>いがい</rt></ruby>にもたくさんの国々と合同で<ruby>訓練<rt>くんれん</rt>
+                </ruby>をして、<ruby>信頼関係<rt>しんらいかんけい</rt></ruby>や<ruby>友好<rt>ゆうこう</rt></ruby>を<ruby>築<rt>きず</rt>
+                </ruby>きながら日々訓練をして<ruby>鍛<rt>きた</rt></ruby>えているよ！
+            </div><b class="big">03</b><b class="word" data-slide="1">国際協力</b>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="dive">
+      <div class="pin">
+        <canvas id="sea"></canvas>
+        <div class="cap"><b>海の上から…</b>スクロールして、もぐってみよう！</div>
+        <div class="cap"><b>潜航かいし！</b><ruby>潜水艦<rt>せんすいかん</rt></ruby>は、海の中をしずかに進むよ。</div>
+        <div class="cap"><b>たよりは「音」</b>ソナーで、まわりのようすを調べるんだ。</div>
+        <div class="depth">ふかさ <strong id="depth">0</strong> m <small>（イメージ）</small></div>
+      </div>
+    </section>
+
+    <section id="ships">
+      <canvas class="fx"></canvas>
+      <div class="wrap">
+        <p class="no y">REAL JMSDF　/　<ruby>写真<rt>しゃしん</rt></ruby>で<ruby>出会<rt>であ</rt></ruby>う、海上自衛隊</p>
+        <h2 class="rv l">今この海で、<ruby>活躍<rt>かつやく</rt></ruby>しているのりもの。</h2>
+        <p><ruby>本物<rt>ほんもの</rt></ruby>の<ruby>姿<rt>すがた</rt></ruby>を見てみよう。</p>
+        <p class="src">写真出典：海上自衛隊ホームページ（<ruby>装備品<rt>そうびひん</rt></ruby>・フォトギャラリー）</p>
+        <figure class="main rv">
+          <div class="shot"><img src="img/07_mogami.jpg" alt="護衛艦もがみ"></div>
+          <figcaption><em>MOGAMI</em>
+            <h3>海を<ruby>進<rt>すす</rt></ruby>む、<ruby>護衛艦<rt>ごえいかん</rt></ruby>「もがみ」。</h3>海の<ruby>上<rt>うえ</rt>
+              </ruby>で、さまざまな役わりを<ruby>担<rt>にな</rt></ruby>う船なんだ。
+          </figcaption>
+        </figure>
+        <div class="two">
+          <figure class="rv l">
+            <div class="shot"><img src="img/08_p1.jpg" alt="哨戒機P-1"></div>
+            <figcaption><em>P-1</em>
+              <h3>02　/　空から海を見守る、P-1</h3><ruby>広<rt>ひろ</rt></ruby>い海を<ruby>調<rt>しら</rt></ruby>べる、哨戒機（しょうかいき）。
+            </figcaption>
+          </figure>
+          <figure class="rv r">
+            <div class="shot"><img src="img/09_us2.jpg" alt="救難飛行艇US-2"></div>
+            <figcaption><em>US-2</em>
+              <h3>03　/　海で人を助ける、US-2</h3><ruby>水<rt>みず</rt></ruby>の上でも<ruby>離着陸<rt>りちゃくりく</rt></ruby>できる、救難機（きゅうなんき）。
+            </figcaption>
+          </figure>
+        </div>
+        <div class="two tight">
+          <figure class="rv l">
+            <div class="shot"><img src="img/10_hashidate.jpg" alt="はしだて型"></div>
+            <figcaption><em>はしだて型</em></figcaption>
+          </figure>
+          <figure class="rv r">
+            <div class="shot"><img src="img/11_maya.jpg" alt="まや型"></div>
+            <figcaption><em>まや型</em></figcaption>
+          </figure>
+          <figure class="rv l">
+            <div class="shot"><img src="img/12_taigei.jpg" alt="たいげい型"></div>
+            <figcaption><em>たいげい型</em></figcaption>
+          </figure>
+          <figure class="rv r">
+            <div class="shot"><img src="img/13_izumo.jpg" alt="いずも型"></div>
+            <figcaption><em>いずも型</em></figcaption>
+          </figure>
+        </div>
+        <div class="center">
+          <p class="lead rv"><ruby>上記<rt>じょうき</rt></ruby>以外にもたくさんののりものがあるよ！<br>詳細は下のボタンをクリック！</p>
+          <button class="yb" data-pop="zukan">のりもの図鑑</button>
+          <p class="lead">ここをチェック！</p>
+        </div>
+        <div class="silrow"></div>
+      </div>
+      <img class="sail" data-sail="1" src="img/02_ship_silhouette.png" alt="" style="left:0;bottom:0;opacity:.75">
+    </section>
+
+    <div class="film" id="film">
+      <div></div>
+      <div></div>
+    </div>
+
+    <section id="theater">
+      <canvas class="fx"></canvas>
+      <div class="wrap">
+        <p class="no y">MOVIE THEATER　/　<ruby>動画<rt>どうが</rt></ruby>で見る</p>
+        <h2><span class="hl rv">うごく海上自衛隊を見てみよう！</span></h2>
+        <div class="screen rv z"><i class="curtain a"></i><i class="curtain c"></i>
+          <div id="main"></div>
+        </div>
+        <div class="carousel" id="carousel" tabindex="0" aria-label="動画をえらぶ（左右キーでも回せます）">
+          <button class="c-arrow prev" type="button" aria-label="まえの動画">‹</button>
+          <div class="ring-view" id="ringView">
+            <div class="ring" id="list"></div>
+          </div>
+          <button class="c-arrow next" type="button" aria-label="つぎの動画">›</button>
+        </div>
+        <div class="c-dots" id="cDots"></div>
+        <p class="tip">
+          くるくる回してサムネをえらんでね（スワイプ・ドラッグ・矢印でも回せるよ）。前にきた動画をもう一度タップするか、大きい画面をタップすると動画のページがひらくよ（YouTube・海上自衛隊HPなど）。おうちの人といっしょに見よう。
+        </p>
+      </div>
+    </section>
+
+    <section id="discover">
+      <div class="radar"></div>
+      <div class="wrap">
+        <p class="no">02　/　DISCOVER</p>
+        <h2><span class="hl rv"><ruby>気<rt>き</rt></ruby>になる「ひみつ」を見つけよう。</span></h2>
+        <p>海の上も、海の<ruby>中<rt>なか</rt></ruby>も、空からも。<br>それぞれにちがう役わりがあるんだ。</p>
+        <div class="three dgrid">
+          <article class="dcard rv" data-pop="d1">
+            <h3><b>01</b>海のうえで</h3>
+            <div>
+              <h4>船のなかま</h4>
+              <p>護衛艦などの船が、海の安全を<br>たしかめたり、人や物を運んだりするよ。</p><img src="img/02_ship_silhouette.png" alt=""><span
+                class="more">海の見守り・物を運ぶ →</span>
+            </div>
+          </article>
+          <article class="dcard rv" data-pop="d2">
+            <h3><b>02</b>海のなかで</h3>
+            <div>
+              <h4>潜水艦</h4>
+              <p>海の中にもぐって活動する船。<br>音などを手がかりに、まわりを調べるよ。</p><img src="img/14_sub_silhouette.png" alt=""><span
+                class="more">海の中の調べ方 →</span>
+            </div>
+          </article>
+          <article class="dcard rv" data-pop="d3">
+            <h3><b>03</b>海のそらで</h3>
+            <div>
+              <h4>航空機</h4>
+              <p>飛行機やヘリコプターが、<br>空から広い海を見守っているよ。</p><img src="img/15_plane_silhouette.png" alt=""><span
+                class="more">飛行機とヘリのちがい →</span>
+            </div>
+          </article>
+        </div>
+        <div class="duo">
+          <button class="g rv l" data-pop="zukan"><span>
+              <h3>海上自衛隊のりものずかん</h3><small class="sp-only">ほかののりものもみてみよう！</small>
+              <p>どんな形？ 何をするの？<br>写真やデータで、くわしく見てみよう。</p><em>ずかんをひらく<i class="arr"> →</i></em>
+            </span><img src="img/16_zukan_cover.jpg" alt="図鑑の表紙"></button>
+          <button class="b rv r" data-pop="day"><span>
+              <h3>海で<ruby>働<rt>はたら</rt></ruby>く人の１日<i class="sp-only">をしろう！</i></h3>
+              <p>船を動かす人、料理をつくる人。<br>いろいろなしごとの１日をのぞこう。</p><em>みんなのしごとを見る<i class="arr"> →</i></em>
+            </span><span class="memo">ある日の１日
+              <hr>06:00 起きる<br>12:00 お昼ごはん<br>どんなメニュー？
+            </span></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="lookout">
+      <div class="wrap">
+        <p class="no y">LOOKOUT GAME　/　見はりに挑戦</p>
+        <h2><span class="hl rv"><ruby>双眼鏡<rt>そうがんきょう</rt></ruby>で、5つ見つけよう！</span></h2>
+        <p>指やマウスを動かして、見つけたらタップ！</p>
+        <div class="field rv z" id="field"></div>
+        <p class="score" id="score" aria-live="polite">見つけた数 0 / 5</p>
+      </div>
+    </section>
+
+    <section id="people">
+      <div class="bgword" data-move="-.3" style="top:30px;left:45%">TEAMWORK</div>
+      <div class="wrap">
+        <p class="no rv l">03　/　PEOPLE &amp; TEAMWORK</p>
+        <h2><span class="hl rv">みんなの<ruby>得意<rt>とくい</rt></ruby>が、ひとつのチームに。</span></h2>
+        <p>船の中には、いろいろなしごとがある。ひとりではできないことも、仲間と力を合わせれば。</p>
+        <div class="three wgrid" style="margin-top:20px">
+          <article class="work rv l">
+            <h3><b>01</b>船を動かす</h3><button data-pop="w1">
+              <h4>安全な<ruby>航海<rt>こうかい</rt></ruby>を支えるしごと</h4>
+              <p><ruby>海図<rt>かいず</rt></ruby>や<ruby>機器<rt>きき</rt></ruby>を<ruby>使<rt>つか</rt></ruby>って、船の<ruby>位置<rt>いち
+                  </rt></ruby>や進む<ruby>方向<rt>ほうこう</rt></ruby>をたしかめるよ。</p>
+              <div class="ph"><img src="img/17_bridge.jpg" alt="艦橋"></div><em>ひみつを発見！</em>
+            </button>
+          </article>
+          <article class="work rv">
+            <h3><b>02</b><ruby>機械<rt>きかい</rt></ruby>を<ruby>整<rt>ととの</rt></ruby>える</h3><button data-pop="w2">
+              <h4>「いつもどおり」を守るしごと</h4>
+              <p>エンジンや機器を<ruby>点検<rt>てんけん</rt></ruby>して、安全に使える<ruby>状態<rt>じょうたい</rt></ruby>を<ruby>保<rt>たも</rt></ruby>つよ。
+              </p>
+              <div class="ph"><img src="img/18_work_engine.jpg" alt="機械を点検する隊員"></div><em>ひみつを発見！</em>
+            </button>
+          </article>
+          <article class="work rv r">
+            <h3><b>03</b><ruby>食事<rt>しょくじ</rt></ruby>をつくる</h3><button data-pop="w3">
+              <h4>毎日の<ruby>元気<rt>げんき</rt></ruby>を支えるしごと</h4>
+              <p>船の中で、たくさんの人の食事をつくるよ。<ruby>栄養<rt>えいよう</rt></ruby>のバランスも<ruby>大切<rt>たいせつ</rt></ruby>。</p>
+              <div class="ph"><img src="img/19_work_cook.jpg" alt="料理をつくる隊員"></div><em>ひみつを発見！</em>
+            </button>
+          </article>
+        </div>
+        <div class="inside rv">
+          <div class="video" data-yt="DHS_6uC8PqU" data-title="艦Tube　護衛艦「あたご」インタビュー" data-img="艦橋"></div>
+          <div>
+            <h3><ruby>艦<rt>かん</rt></ruby>の中をのぞいてみよう！</h3>
+            <p>船ではたらく人のようすを、動画で見てみよう。</p><button class="watch" data-goto="theater">ほかの動画も見る →</button>
+          </div>
+        </div>
+        <div class="want">
+          <h3>もっと知りたい？</h3>
+          <p class="rv z">「海で働く人の１日」ものぞいてみよう！</p>
+          <div class="feet" id="feet"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="behind">
+      <canvas class="fx"></canvas>
+      <div class="wrap">
+        <p class="no y">BEHIND THE SCENES　/　人を知る</p>
+        <h2><span class="hl rv">かっこよさの、その先に。</span></h2>
+        <p>ひとりひとりが、<ruby>自分<rt>じぶん</rt></ruby>の役わりを。</p>
+        <div class="lay">
+          <figure class="rv l">
+            <div class="shot"><img src="img/20_mogami_crew.jpg" alt="護衛艦もがみと隊員たち"></div>
+            <figcaption>写真：護衛艦「もがみ」と<ruby>隊員<rt>たいいん</rt></ruby>たち<br>写真出典：海上自衛隊ホームページ｜護衛艦「もがみ」<ruby>型<rt>がた</rt></ruby>
+              フォトギャラリー</figcaption>
+          </figure>
+          <div class="rv r">
+            <p class="under"><span>船だけじゃない。</span><br><span>支える人がいる。</span></p>
+            <p>船を動かす人、機器を整える人、<br>食事をつくる人。<br><br>海上自衛隊のしごとは、<br>たくさんの人の力でつながっている。</p>
+          </div>
+        </div>
+        <p class="research rv">気になったしごとを、もっと調べてみよう!!</p>
+        <div class="vline rv-line"></div>
+      </div>
+      <img class="sail" data-sail="1" src="img/02_ship_silhouette.png" alt="" style="bottom:0">
+    </section>
+
+    <section id="why">
+      <div class="wrap">
+        <p class="no rv l">04　/　SEA QUESTIONS</p>
+        <h2><span class="hl rv">海の「どうして？」ミニノート</span></h2>
+        <div class="why">
+          <div class="rv l">
+            <h3><b>Q</b>どうして船は浮く？</h3>
+            <div class="panel2"><img class="floater" src="img/02_ship_silhouette.png" alt="水に浮かぶ船">
+              <div class="sea"></div>
+              <div class="arrows"><span>⇧</span><span>⇧</span><span>⇧</span><span>⇧</span></div>
+            </div>
+          </div>
+          <div class="rv r">
+            <h3><b>A</b>回答</h3>
+            <div class="panel2 answer">タップして見てみよう！<div class="secret">
+                <p>水の中では、物を上に押す力が働くよ。<br>この力を船の形を工夫して使って<br>重い体を支えているんだ。</p><button id="reveal"
+                  aria-label="答えを見る"><span>？</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="quiz">
+      <div class="wrap qz">
+        <div class="rv l">
+          <p>05　/　QUIZ CHALLENGE</p>
+          <h2>きみは、いくつわかるかな？</h2>
+          <p>クイズで<ruby>楽<rt>たの</rt></ruby>しく、海のものしりになろう。</p><button class="dark" id="start">クイズにちょうせん！ →</button>
+        </div>
+        <div class="qbox rv r" id="qbox">
+          <div class="qhead"><i>Q</i>
+            <div>
+              <h3 id="q"></h3>
+              <p id="hint"></p>
+            </div>
+          </div>
+          <div id="choices"></div>
+          <div id="result" aria-live="polite"></div>
+          <button class="dark" id="next" hidden style="margin-top:6px">つぎの問題 →</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="cert">
+      <div class="wrap">
+        <p class="no">STAMP RALLY　/　たんけんスタンプ</p>
+        <h2><span class="hl rv">5つ集めて、認定証をもらおう！</span></h2>
+        <div class="stamps" id="stamps"></div>
+        <p id="certMsg">ページをたんけんして、ゲームとクイズをクリアしよう。</p>
+        <form id="certForm" hidden><input id="name" maxlength="10" placeholder="ニックネーム" aria-label="ニックネーム"> <button
+            class="watch">認定証をつくる</button></form>
+        <canvas id="certCanvas" width="1000" height="700" hidden></canvas>
+        <p><a class="dark" id="save" download="nintei.png" hidden>画像をほぞんする ↓</a></p>
+      </div>
+    </section>
+
+    <section id="event">
+      <div class="wrap event rv">
+        <div>
+          <h2>もっと<ruby>近<rt>ちか</rt></ruby>くで、見てみよう。</h2>
+          <p>船の見学やイベントを、おうちの人といっしょに探そう。</p>
+          <ol>
+            <li>① おうちの人と<ruby>日程<rt>にってい</rt></ruby>を確認</li>
+            <li>② <ruby>申込<rt>もうしこ</rt></ruby>みが必要か確認</li>
+            <li>③ <ruby>持<rt>も</rt></ruby>ち物や<ruby>会場<rt>かいじょう</rt></ruby>のルールを確認</li>
+          </ol>
+          <small>※ <ruby>開催日<rt>かいさいび</rt></ruby>・申込方法は公式の案内をご確認ください。</small>
+        </div>
+        <button class="white" data-pop="dummy"><ruby>見学<rt>けんがく</rt></ruby>・イベントを<ruby>探<rt>さが</rt></ruby>す →</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot">
+        <div class="brand">
+          <p>海上自衛隊</p>
+          <h3>うみのひみつ探検隊</h3>
+          <p><small>海を知る。人を知る。<ruby>未来<rt>みらい</rt></ruby>につながる。</small></p>
+        </div>
+        <div class="links">
+          <button data-pop="dummy"><ruby>保護者<rt>ほごしゃ</rt></ruby>・<ruby>先生<rt>せんせい</rt></ruby>の方へ</button><button
+            data-pop="dummy">海上自衛隊 公式サイト</button><a class="top" href="#top">ページの<ruby>最初<rt>さいしょ</rt></ruby>へ ↑</a>
+          <button data-pop="dummy">海上自衛隊<ruby>採用情報<rt>さいようじょうほう</rt></ruby></button><small class="gov">海上自衛隊 キッズ向けサイト ｜
+            <ruby>防衛省<rt>ぼうえいしょう</rt></ruby></small>
+        </div>
+      </div>
+      <p class="note">※学内コンテスト用のカンプです。公式サイトではありません。</p>
+    </div>
+    <img class="bigsub" id="bigsub" src="img/14_sub_silhouette.png" alt="">
+  </footer>
+
+  <div id="stampBadge">スタンプ 0/5</div>
+  <button id="horn" aria-label="汽笛を鳴らす" title="汽笛">📯</button>
+  <dialog id="dlg"><button id="close" aria-label="とじる">✕</button>
+    <div id="body"></div>
+  </dialog>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
